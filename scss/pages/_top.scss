@@ -99,9 +99,188 @@ Top
   line-height: 1.85;
 }
 
-// sec03：施工事例
+// sec03：施工事例（注目の1件＋右に2件）
+.sec03-list {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: rem(24);
+}
+
+.sec03-main {
+  grid-row: span 2;
+}
+
+.sec03-main-link,
+.sec03-item-link {
+  display: flex;
+  height: 100%;
+  background: var(--color_white);
+  border: 1px solid var(--color_border);
+  border-radius: 10px;
+  overflow: hidden;
+
+  & img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  @media (any-hover: hover) {
+    & img {
+      transition: transform .5s var(--ease);
+    }
+
+    &:hover img {
+      transform: scale(1.04);
+    }
+
+    &:hover .sec03-main-ttl,
+    &:hover .sec03-item-ttl {
+      color: var(--color_secondary);
+    }
+  }
+}
+
+.sec03-main-link {
+  flex-direction: column;
+}
+
+// ビフォー・アフター
+.sec03-ba {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: rem(4);
+  background: var(--color_white);
+
+  // 中央の矢印
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: rem(36);
+    height: rem(36);
+    border: 3px solid var(--color_white);
+    border-radius: 50%;
+    background: var(--color_secondary) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M4 2l4 4-4 4' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / rem(12) no-repeat;
+    translate: -50% -50%;
+  }
+}
+
+.sec03-ba-item {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+
+  & figcaption {
+    position: absolute;
+    left: rem(10);
+    bottom: rem(10);
+    padding: rem(2) rem(10);
+    border-radius: 999px;
+    background: var(--color_primary);
+    color: var(--color_white);
+    font-size: rem(11);
+    font-weight: 700;
+    letter-spacing: .15em;
+    line-height: 1.7;
+  }
+
+  &.after figcaption {
+    background: var(--color_secondary);
+  }
+}
+
+.sec03-main-body {
+  flex: 1;
+  padding: rem(24) rem(28) rem(28);
+}
+
+.sec03-main-ttl {
+  margin-top: rem(10);
+  color: var(--color_primary);
+  font-size: rem(20);
+  line-height: 1.6;
+  transition: color .3s;
+}
+
+.sec03-main-txt {
+  margin-top: rem(8);
+  color: var(--color_text_sub);
+  font-size: rem(14);
+  line-height: 1.85;
+}
+
+.sec03-spec {
+  display: flex;
+  flex-wrap: wrap;
+  gap: rem(4) rem(24);
+  margin-top: rem(16);
+  padding-top: rem(14);
+  border-top: 1px solid var(--color_border);
+  font-size: rem(13);
+  line-height: 1.7;
+
+  & div {
+    display: flex;
+    align-items: baseline;
+    gap: rem(8);
+  }
+
+  & dt {
+    color: var(--color_text_sub);
+  }
+
+  & dd {
+    color: var(--color_primary);
+    font-weight: 700;
+  }
+
+  & strong {
+    color: var(--color_secondary);
+    font-size: rem(16);
+  }
+}
+
+// 右側の2件（横並びカード）
+.sec03-item-img {
+  flex-shrink: 0;
+  width: 42%;
+  overflow: hidden;
+}
+
+.sec03-item-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: rem(20) rem(22);
+}
+
+.sec03-item-ttl {
+  margin-top: rem(10);
+  color: var(--color_primary);
+  font-size: rem(16);
+  line-height: 1.6;
+  transition: color .3s;
+}
+
+.sec03-item-meta {
+  margin-top: rem(8);
+  color: var(--color_text_sub);
+  font-size: rem(12);
+  line-height: 1.6;
+
+  & strong {
+    color: var(--color_secondary);
+    font-size: rem(14);
+  }
+}
+
 .sec03-btn {
-  margin-top: rem(33);
+  margin-top: rem(40);
 }
 
 @media (max-width: $tab) {
@@ -191,6 +370,59 @@ Top
   .sec01-txt {
     margin-top: rem(4);
     font-size: rem(14);
+  }
+
+  .sec03-list {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+    gap: rem(16);
+  }
+
+  .sec03-main {
+    grid-row: auto;
+    margin-bottom: rem(8);
+  }
+
+  .sec03-ba::after {
+    width: rem(30);
+    height: rem(30);
+    background-size: rem(10);
+  }
+
+  .sec03-ba-item figcaption {
+    left: rem(8);
+    bottom: rem(8);
+    padding-inline: rem(8);
+    font-size: rem(10);
+  }
+
+  .sec03-main-body {
+    padding: rem(20) rem(20) rem(22);
+  }
+
+  .sec03-main-ttl {
+    font-size: rem(18);
+  }
+
+  .sec03-spec {
+    gap: rem(2) rem(18);
+  }
+
+  .sec03-item-img {
+    width: rem(120);
+  }
+
+  .sec03-item-body {
+    padding: rem(14) rem(16);
+  }
+
+  .sec03-item-ttl {
+    margin-top: rem(6);
+    font-size: rem(14);
+  }
+
+  .sec03-item-meta {
+    margin-top: rem(4);
   }
 
   .sec03-btn {
