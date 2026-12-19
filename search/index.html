@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>検索結果｜あおぞらリフォーム</title>
+  <meta name="description" content="キッチンや浴室の水回りから外壁塗装まで。地域密着の自社施工で、現地調査とお見積もりは無料です。株式会社あおぞらリフォーム（架空の企業・自主制作デモサイト）。">
+  <meta name="robots" content="noindex">
+  
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="あおぞらリフォーム">
+  <meta property="og:title" content="検索結果｜あおぞらリフォーム">
+  <meta property="og:description" content="キッチンや浴室の水回りから外壁塗装まで。地域密着の自社施工で、現地調査とお見積もりは無料です。株式会社あおぞらリフォーム（架空の企業・自主制作デモサイト）。">
+  <meta property="og:url" content="https://aozora-reform.example/search/">
+  <meta property="og:image" content="https://aozora-reform.example/images/share/ogp.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  
+  <link rel="icon" href="../images/share/favicon.ico" sizes="any">
+  <link rel="icon" href="../images/share/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../images/share/apple-touch-icon.png">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/behavior.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container h-inner">
+      <div class="h-logo">
+        <a href="../" class="logo">
+          <img src="../images/share/logo-mark.svg" alt="" width="30" height="30" class="logo-mark">
+          <span class="logo-txt">あおぞらリフォーム<span class="logo-sub" lang="en">AOZORA REFORM</span></span>
+        </a>
+      </div>
+      <nav class="gnavi" aria-label="グローバルナビゲーション">
+        <ul class="gnavi-links">
+          <li><a href="../">トップ</a></li>
+          <li><a href="../company/">会社概要</a></li>
+          <li><a href="../service/">サービス</a></li>
+          <li><a href="../works/">施工事例</a></li>
+          <li><a href="../news/">お知らせ</a></li>
+          <li><a href="../blog/">ブログ</a></li>
+        </ul>
+      </nav>
+      <a href="../contact/" class="btn-contact">お問い合わせ</a>
+      <button type="button" class="sp-menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="sp-navi">
+        <span class="sp-menu-btn-line"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+    <nav class="sp-navi-drawer" id="sp-navi" aria-label="スマートフォン用メニュー">
+      <ul class="sp-navi-links">
+        <li><a href="../">トップ</a></li>
+        <li><a href="../company/">会社概要</a></li>
+        <li><a href="../service/">サービス</a></li>
+        <li><a href="../works/">施工事例</a></li>
+        <li><a href="../news/">お知らせ</a></li>
+        <li><a href="../blog/">ブログ</a></li>
+      </ul>
+      <div class="sp-navi-btn">
+        <a href="../contact/" class="btn orange">お問い合わせ</a>
+      </div>
+    </nav>
+  </header>
+
+  <main aria-labelledby="page-ttl">
+    <div class="page-hero">
+      <div class="container">
+        <hgroup>
+          <p class="page-hero-en" lang="en">SEARCH</p>
+          <h1 class="page-hero-ttl" id="page-ttl">検索結果</h1>
+        </hgroup>
+      </div>
+    </div>
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <div class="container">
+        <ol>
+          <li><a href="../">トップ</a></li>
+          <li><span aria-current="page">検索結果</span></li>
+        </ol>
+      </div>
+    </nav>
+    <div class="under bg-beige">
+      <div class="container">
+        <form class="search-form" action="../search/" method="get" role="search">
+          <label for="search-input" class="sr-only">サイト内検索</label>
+          <input type="search" class="form-input" id="search-input" name="s" placeholder="キーワードを入力">
+          <button type="submit" class="btn navy">検索</button>
+        </form>
+        <div class="search-result" id="search-result" aria-live="polite">
+          <section class="search-empty" id="search-empty" aria-labelledby="search-empty-ttl">
+            <h2 id="search-empty-ttl">該当するページが見つかりませんでした。</h2>
+            <p>キーワードを変えてお試しください。</p>
+            <div class="btn-wrap center">
+              <a href="../" class="btn navy">トップへ戻る</a>
+            </div>
+          </section>
+          <div id="search-hit" hidden>
+            <h2 class="sr-only">検索結果一覧</h2>
+            <p class="search-count" id="search-count"></p>
+            <ul class="search-list" id="search-list"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="f-logo">
+        <a href="../" class="logo">
+          <img src="../images/share/logo-mark-footer.svg" alt="" width="30" height="30" class="logo-mark">
+          <span class="logo-txt">あおぞらリフォーム<span class="logo-sub" lang="en">AOZORA REFORM</span></span>
+        </a>
+      </div>
+      <address class="f-info">
+        株式会社あおぞらリフォーム<br>
+        〒000-0000 ○○県○○市○○町1-2-3（架空） ／ 電話 <a href="tel:000-0000-0000">000-0000-0000</a><br>
+        営業時間 9:00〜18:00（日曜・祝日 定休） ／ 対応エリア：○○市を中心に車で60分圏内
+      </address>
+      <nav aria-label="フッターナビゲーション">
+        <ul class="f-links">
+          <li><a href="../">トップ</a></li>
+          <li><a href="../company/">会社概要</a></li>
+          <li><a href="../service/">サービス</a></li>
+          <li><a href="../works/">施工事例</a></li>
+          <li><a href="../news/">お知らせ</a></li>
+          <li><a href="../blog/">ブログ</a></li>
+          <li><a href="../contact/">お問い合わせ</a></li>
+          <li><a href="../privacy-policy/">プライバシーポリシー</a></li>
+        </ul>
+      </nav>
+      <p class="f-notice">このサイトは自主制作デモ（架空の企業）です。実在の企業ではありません。</p>
+      <p class="copyright"><small lang="en">&copy; Aozora Reform (Demo)</small></p>
+    </div>
+  </footer>
+  <script type="application/json" id="search-index">[{"url":"","type":"ページ","title":"トップ","text":"住み慣れた家を、今の暮らしに合う形へ。キッチンや浴室の水回りから外壁塗装まで。自社施工で、間に入る業者がいません下請けへの丸投げをしないため、費用の内訳をご説明できます。お見積もりは無料、追加費用は必ず事前にご説明します施工中に費用が変わる場合は、了承をいただいてから進めます。施工後は1年点検に伺います小さな不具合のうちに気付けるよう、点検のご案内をお送りします。"},{"url":"company/","type":"ページ","title":"会社概要","text":"代表あいさつ 会社情報 沿革 株式会社あおぞらリフォーム 代表取締役 青空 太郎 〒000-0000 ○○県○○市○○町1-2-3（架空） 000-0000-0000（架空の表記。実在の番号は使わない） 9:00〜18:00（日曜・祝日 定休） ○○市を中心に車で60分圏内 住宅リフォーム（水回り、外壁・屋根、バリアフリー、全面改修） ○○県知事許可（般-00）第00000号（架空の表記）"},{"url":"service/#kitchen","type":"サービス","title":"キッチンリフォーム","text":"使い勝手は、毎日のことだからこそ妥協したくない部分です。収納量と動線を見直し、掃除のしやすい素材でご提案します。 収納不足と油汚れの掃除に悩んでいる方。"},{"url":"service/#bath","type":"サービス","title":"浴室・洗面リフォーム","text":"冬場の寒さとカビの掃除が、浴室リフォームのご相談で最も多い理由です。断熱性の高いユニットバスへの交換が中心です。 在来浴室からユニットバスへ替えたい方。"},{"url":"service/#toilet","type":"サービス","title":"トイレリフォーム","text":"便器の交換と内装の貼り替えで、短期間で印象が変わります。手洗い器の新設や手すりの併設も同時にできます。 水漏れや古さが気になり始めた方。"},{"url":"service/#exterior","type":"サービス","title":"外壁塗装・屋根リフォーム","text":"外壁のひび割れや色あせは、雨漏りの前兆でもあります。塗装とあわせて、傷んだ部分の補修まで一緒に行います。 築15年以上で外壁の点検をしたことがない方。"},{"url":"service/#barrier-free","type":"サービス","title":"バリアフリー・手すり設置","text":"転倒の多くは、家の中の段差とつかまる場所の不足で起きます。手すりの設置と段差の解消は、短い工期で対応できます。 ご家族の安全のために備えたい方。"},{"url":"service/#full-renovation","type":"サービス","title":"全面リフォーム","text":"間取りの変更を含む全面改修です。耐震や断熱の確認も含め、設計段階から一緒に進めます。 中古住宅の購入や住み替えとあわせて検討している方。"},{"url":"works/kitchen-k/","type":"施工事例","title":"○○市のK様邸 キッチンリフォーム","text":"キッチン キッチン 収納が足りず、調理中の動線も悪い。明るく、掃除のしやすいキッチンにしたい。 吊り戸棚をやめて収納量を確保し、ワークトップを広げました。床は拭き取りやすい素材に替え、照明を手元灯つきに変更しています。"},{"url":"works/bath-s/","type":"施工事例","title":"○○市のS様邸 浴室・洗面リフォーム","text":"水回り 浴室・洗面所 冬場の浴室が寒く、タイル目地のカビ掃除も負担になっている。暖かく、掃除のしやすい浴室にしたい。 在来浴室を断熱性の高いユニットバスに交換しました。洗面所は床を張り替え、収納付きの洗面台にして朝の身支度をしやすくしています。"},{"url":"works/exterior-t/","type":"施工事例","title":"○○市のT様邸 外壁塗装","text":"外壁・屋根 外壁全体 外壁のひび割れと色あせが目立ってきた。雨漏りになる前に手を入れておきたい。 ひび割れ部分を補修してから、耐候性の高い塗料で3回塗りに仕上げました。傷んでいた雨どいも同時に交換しています。"},{"url":"works/toilet-m/","type":"施工事例","title":"○○市のM様邸 トイレリフォーム","text":"水回り トイレ 便器の水漏れが気になってきた。親も使いやすいように、手すりも付けたい。 節水型の便器に交換し、床と壁紙を張り替えました。立ち座りを支える手すりを同時に取り付けています。"},{"url":"works/barrier-free-y/","type":"施工事例","title":"○○市のY様邸 手すり設置・段差解消","text":"その他 玄関・廊下・浴室 玄関の段差でつまずくことが増えた。家の中を安心して歩けるようにしたい。 玄関と廊下、浴室の出入口に手すりを設置し、廊下と洋室の間の段差をなくしました。"},{"url":"works/full-renovation-n/","type":"施工事例","title":"○○市のN様邸 全面リフォーム","text":"その他 住まい全体 購入した中古住宅を、今の暮らしに合う間取りにしたい。冬の寒さも解消したい。 和室2間を広いLDKにまとめ、床と壁に断熱材を追加しました。耐震診断の結果をふまえ、壁の補強も同時に行っています。"},{"url":"news/year-end-holidays/","type":"お知らせ","title":"年末年始の営業について","text":"12月29日から1月4日まで休業いたします。期間中のお問い合わせはフォームからお送りください。1月5日以降に順次ご返信します。"},{"url":"news/works-added/","type":"お知らせ","title":"施工事例を3件追加しました","text":"施工事例ページに、キッチン・浴室・外壁塗装の事例を3件追加しました。工事前後の写真と費用もあわせて掲載しています。リフォームをご検討中の方は、ぜひ参考にご覧ください。"},{"url":"news/free-estimate/","type":"お知らせ","title":"現地調査・お見積もり無料のご案内","text":"現地調査とお見積もりは無料で承っています。ご相談の段階で費用が発生することはありません。お見積もりの内容にご納得いただいてからのご契約となりますので、お気軽にお問い合わせください。"},{"url":"news/summer-holidays/","type":"お知らせ","title":"夏季休業のお知らせ","text":"8月13日から8月16日まで休業いたします。期間中のお問い合わせはフォームからお送りください。8月17日以降に順次ご返信します。"},{"url":"news/showroom-reservation/","type":"お知らせ","title":"ショールームの見学予約について","text":"ショールームの見学は予約制です。キッチンや浴室の実物をご覧いただけます。ご希望の日時をお問い合わせフォームからお知らせください。"},{"url":"news/website-open/","type":"お知らせ","title":"ホームページを開設しました","text":"株式会社あおぞらリフォームのホームページを開設しました。サービス内容や施工事例を順次掲載していきます。"},{"url":"blog/kitchen-reform-cost/","type":"ブログ","title":"キッチンリフォームの費用は、何で決まるのか","text":"本体価格より工事費と付帯工事で差が出る理由を、見積もりの見方とあわせて解説します。キッチンリフォームの見積もりを見比べると、同じような工事でも金額に差があることに気付きます。その差は、本体の価格そのものよりも、工事費と付帯工事の範囲で生まれることが少なくありません。本体のグレードで変わる部分システムキッチンの本体価格は、扉材やワークトップの素材、収納の仕様で変わります。毎日触れる部分ですので、掃除のしやすさと耐久性を基準に選ぶと、価格と満足度のバランスが取りやすくなります。配管の移動など、工事で変わる部分シンクやコンロの位置を変える場合は、給排水やガス・電気の配管工事が追加になります。間取りを大きく変えず、位置をそのままにすると、工事費を抑えられることが多いです。見積もりで確認すべき3点確認したいのは、撤去・処分費が含まれているか、電気工事や内装の貼り替えまで入っているか、そして追加費用が発生する条件が書かれているかの3点です。項目が分かれている見積もりほど、後から比べやすくなります。まとめ配管の状態など、現地調査でしか分からない項目もあります。気になる点は、見積もりの段階で遠慮なくお聞きください。"},{"url":"blog/exterior-painting-timing/","type":"ブログ","title":"外壁塗装の時期を見分ける3つのサイン","text":"築年数だけでは判断できない外壁の劣化サインを、ご自宅で確認できる方法とあわせて紹介します。外壁塗装の目安は「築10年前後」とよく言われますが、日当たりや立地によって傷み方は大きく変わります。築年数だけで判断せず、外壁の状態を見ることが大切です。サイン1：触ると白い粉がつく外壁を手でなでたときに白い粉がつく状態は「チョーキング」と呼ばれ、塗膜が劣化しているサインです。防水性が落ち始めているため、塗り替えを検討する時期といえます。サイン2：ひび割れがある髪の毛ほどの細いひび割れでも、放置すると雨水が入り込む原因になります。幅が広いものや、窓まわりから伸びているものは早めの点検をおすすめします。サイン3：目地のシーリングが痩せている外壁材のつなぎ目にあるシーリング（コーキング）が縮んだり、すき間ができたりしていないか確認してください。外壁塗装とあわせて打ち替えることが多い部分です。まとめ当てはまるものがあれば、まずは現地調査で状態を確認するのが確実です。点検だけのご依頼も承っています。"},{"url":"blog/bathroom-cold-measures/","type":"ブログ","title":"冬の浴室が寒いときに見直したい3つのこと","text":"浴室の寒さの原因と、リフォームで改善できるポイントを、費用の目安とあわせて紹介します。冬の浴室の寒さは、快適さだけでなく、急な温度差による体への負担にもつながります。原因を知ることで、どこから手を入れるべきかが見えてきます。床と壁の断熱タイル張りの在来浴室は、床や壁から熱が逃げやすい構造です。断熱材入りのユニットバスに交換すると、入浴時のひやっとした冷たさが和らぎます。窓まわり浴室の窓は熱の出入りが大きい場所です。内窓の設置や断熱性の高いガラスへの交換は、比較的短い工期で行えます。暖房設備浴室暖房乾燥機を設置すると、入浴前に浴室を暖めておけます。雨の日の衣類乾燥にも使えるため、満足度の高い設備です。まとめどの方法が合うかは、浴室の構造や築年数によって異なります。現地調査のうえ、ご予算に合わせた組み合わせをご提案します。"},{"url":"blog/handrail-height/","type":"ブログ","title":"手すりの高さはどう決める？取り付け前の確認ポイント","text":"使う方の体格や動作に合わせた手すりの高さと、取り付け前に確認しておきたい点をまとめました。手すりは「付ければ安心」ではなく、使う方の体格や動作に合っていることが大切です。取り付け前に確認しておきたいポイントをまとめました。廊下や階段の手すり歩行を支える横向きの手すりは、使う方が自然に立ったときの手首の高さが目安です。実際に立っていただき、位置を確かめてから取り付けます。トイレや玄関の手すり立ち座りや靴の脱ぎ履きを支える場所では、縦向きの手すりが役立ちます。体を引き上げる動作を想定して、握りやすい位置を決めます。壁の下地の確認手すりには体重がかかるため、壁の中の下地にしっかり固定する必要があります。下地がない場所には補強板を設けてから取り付けます。まとめ手すりの設置は1日で終わることが多い工事です。ご家族の動きを一緒に確認しながら、最適な位置をご提案します。"},{"url":"contact/","type":"ページ","title":"お問い合わせ","text":"リフォームのご相談、現地調査・お見積もりのご依頼"},{"url":"privacy-policy/","type":"ページ","title":"プライバシーポリシー","text":"個人情報の取り扱い"}]</script>
+</body>
+</html>
