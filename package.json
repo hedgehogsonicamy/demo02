@@ -1,0 +1,18 @@
+{
+  "name": "aozora-reform",
+  "version": "1.0.0",
+  "description": "あおぞらリフォーム（架空）静的サイト",
+  "scripts": {
+    "build:css": "sass scss/style.scss css/style.css --style=expanded --no-source-map",
+    "build:html": "node build.js",
+    "build": "npm run build:css && npm run build:html",
+    "watch:css": "sass scss/style.scss css/style.css --style=expanded --no-source-map --watch"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "handlebars": "^4.7.10",
+    "sass": "^2.2.0"
+  },
+  "private": true
+}
