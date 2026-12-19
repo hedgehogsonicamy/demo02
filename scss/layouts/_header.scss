@@ -1,0 +1,261 @@
+@use "../foundation/variables" as *;
+
+/*-----------------------------------------------------------
+Header
+-----------------------------------------------------------*/
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--color_white);
+  border-bottom: 1px solid var(--color_border);
+}
+
+.h-inner {
+  display: flex;
+  align-items: center;
+  height: rem(76);
+}
+
+// ロゴ（ヘッダー・フッター共通）
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: rem(9);
+  flex-shrink: 0;
+}
+
+.logo-mark {
+  width: rem(30);
+  height: rem(30);
+  flex-shrink: 0;
+}
+
+.logo-txt {
+  display: flex;
+  flex-direction: column;
+  color: var(--color_primary);
+  font-size: rem(20);
+  font-weight: 700;
+  letter-spacing: .04em;
+  line-height: 1.2;
+}
+
+.logo-sub {
+  margin-top: rem(4);
+  color: #82888F;
+  font-size: rem(9);
+  font-weight: 500;
+  letter-spacing: .25em;
+  line-height: 1;
+}
+
+.gnavi {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.gnavi-links {
+  display: flex;
+  gap: rem(26);
+
+  & a {
+    position: relative;
+    display: block;
+    padding: rem(6) 0;
+    color: var(--color_text);
+    font-size: rem(15);
+    line-height: 1.5;
+    transition: color .3s;
+
+    &[aria-current] {
+      color: var(--color_secondary);
+      font-weight: 700;
+    }
+
+    @media (any-hover: hover) {
+      &:hover {
+        color: var(--color_secondary);
+      }
+    }
+  }
+}
+
+.btn-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: rem(100);
+  height: rem(40);
+  background: var(--color_secondary);
+  border-radius: 4px;
+  color: var(--color_white);
+  font-size: rem(13);
+  font-weight: 700;
+  letter-spacing: .02em;
+  flex-shrink: 0;
+  transition: opacity .3s;
+
+  @media (any-hover: hover) {
+    &:hover {
+      opacity: .85;
+    }
+  }
+}
+
+// SP メニューボタン
+.sp-menu-btn {
+  display: none;
+  position: relative;
+  width: rem(44);
+  height: rem(44);
+  margin-right: rem(-9);
+}
+
+.sp-menu-btn-line {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: rem(26);
+  height: rem(18);
+  transform: translate(-50%, -50%);
+
+  & span {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--color_primary);
+    border-radius: 2px;
+    transition: transform .3s var(--ease), opacity .3s;
+
+    &:nth-child(1) {
+      top: 0;
+    }
+
+    &:nth-child(2) {
+      top: 8px;
+    }
+
+    &:nth-child(3) {
+      top: 16px;
+    }
+  }
+}
+
+.sp-menu-btn.is-open {
+  & span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  & span:nth-child(2) {
+    opacity: 0;
+  }
+
+  & span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+}
+
+// SP ドロワー（カンプなし。配色はサイトのネイビーに合わせる）
+.sp-navi-drawer {
+  display: none;
+}
+
+@media (max-width: 1100px) and (min-width: $sp + 1) {
+  .gnavi-links {
+    gap: rem(18);
+
+    & a {
+      font-size: rem(14);
+    }
+  }
+}
+
+@media (max-width: $sp) {
+  .h-inner {
+    height: rem(64);
+  }
+
+  .logo {
+    gap: rem(8);
+  }
+
+  .logo-mark {
+    width: rem(26);
+    height: rem(26);
+  }
+
+  .logo-txt {
+    font-size: rem(16);
+    letter-spacing: .02em;
+    white-space: nowrap;
+  }
+
+  .logo-sub {
+    font-size: rem(8);
+    margin-top: rem(3);
+  }
+
+  .gnavi {
+    display: none;
+  }
+
+  .h-inner .btn-contact {
+    margin-left: auto;
+  }
+
+  .sp-menu-btn {
+    display: block;
+    margin-left: rem(8);
+  }
+
+  .sp-navi-drawer {
+    display: block;
+    position: fixed;
+    top: var(--header_height);
+    left: 0;
+    z-index: 99;
+    width: 100%;
+    height: calc(100dvh - var(--header_height));
+    padding: rem(16) rem(20) rem(40);
+    background: var(--color_primary);
+    overflow-y: auto;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .3s, visibility .3s;
+
+    &.is-open {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+
+  .sp-navi-links {
+    & li {
+      border-bottom: 1px solid rgba(255, 255, 255, .15);
+    }
+
+    & a {
+      display: block;
+      padding: rem(16) rem(4);
+      color: var(--color_white);
+      font-size: rem(16);
+      font-weight: 700;
+
+      &[aria-current] {
+        color: var(--color_secondary_light);
+      }
+    }
+  }
+
+  .sp-navi-btn {
+    margin-top: rem(28);
+
+    & .btn {
+      width: 100%;
+    }
+  }
+}

@@ -1,0 +1,59 @@
+@use "../foundation/variables" as *;
+
+/*-----------------------------------------------------------
+見出し（英字アイブロウ＋和文見出し＋オレンジのバー）
+-----------------------------------------------------------*/
+
+.ttl-sec {
+  margin-bottom: rem(32);
+  text-align: center;
+
+  &::after {
+    content: "";
+    display: block;
+    width: 52px;
+    height: 3px;
+    margin: rem(10) auto 0;
+    background: var(--color_secondary);
+  }
+
+  &.left {
+    text-align: left;
+
+    &::after {
+      margin-left: 0;
+    }
+  }
+}
+
+.ttl-sec-en {
+  display: block;
+  color: var(--color_secondary);
+  font-size: rem(12);
+  font-weight: 700;
+  letter-spacing: .3em;
+  line-height: 1.5;
+  margin-bottom: rem(12);
+}
+
+.ttl-sec-ja {
+  color: var(--color_primary);
+  font-size: rem(30);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+@media (max-width: $sp) {
+  .ttl-sec {
+    margin-bottom: rem(28);
+  }
+
+  .ttl-sec-en {
+    font-size: rem(11);
+    margin-bottom: rem(8);
+  }
+
+  .ttl-sec-ja {
+    font-size: rem(22);
+  }
+}

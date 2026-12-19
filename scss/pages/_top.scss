@@ -1,0 +1,199 @@
+@use "../foundation/variables" as *;
+
+/*-----------------------------------------------------------
+Top
+-----------------------------------------------------------*/
+
+// ヒーロー
+.hero {
+  padding: rem(72) 0;
+  background: var(--color_primary);
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1fr rem(471);
+  align-items: center;
+  gap: rem(48);
+}
+
+.hero-en {
+  display: block;
+  color: var(--color_secondary_light);
+  font-size: rem(12);
+  font-weight: 700;
+  letter-spacing: .3em;
+  line-height: 1.5;
+  margin-bottom: rem(16);
+}
+
+.hero-ttl {
+  color: var(--color_white);
+  font-size: rem(40);
+  font-weight: 700;
+  letter-spacing: .02em;
+  line-height: 1.5;
+}
+
+.hero-txt {
+  margin-top: rem(14);
+  color: var(--color_on_primary);
+  font-size: rem(16);
+  line-height: 1.75;
+}
+
+.hero-btns {
+  margin-top: rem(28);
+
+  & .btn {
+    min-width: rem(165);
+  }
+}
+
+.hero-img {
+  border-radius: 12px;
+  overflow: hidden;
+
+  & img {
+    width: 100%;
+    aspect-ratio: 471 / 380;
+    object-fit: cover;
+  }
+}
+
+// 共通：トップのセクション余白
+.top-sec {
+  padding: rem(80) 0;
+}
+
+// sec01：3つの約束
+.sec01-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: rem(28);
+}
+
+.sec01-item {
+  padding: rem(19) 0 rem(20);
+  border-top: 3px solid var(--color_secondary);
+}
+
+.sec01-num {
+  display: block;
+  color: var(--color_secondary);
+  font-size: rem(26);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.sec01-ttl {
+  margin-top: rem(10);
+  color: var(--color_primary);
+  font-size: rem(16);
+  line-height: 1.8;
+}
+
+.sec01-txt {
+  color: var(--color_text_sub);
+  font-size: rem(14);
+  line-height: 1.85;
+}
+
+// sec03：施工事例
+.sec03-btn {
+  margin-top: rem(33);
+}
+
+@media (max-width: $tab) {
+  .hero-inner {
+    grid-template-columns: 1fr rem(380);
+    gap: rem(36);
+  }
+
+  .hero-ttl {
+    font-size: rem(34);
+  }
+}
+
+@media (max-width: $sp) {
+  .hero {
+    padding: rem(44) 0 rem(44);
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    gap: rem(16);
+  }
+
+  .hero-en {
+    font-size: rem(11);
+    margin-bottom: rem(12);
+  }
+
+  .hero-ttl {
+    font-size: rem(28);
+    line-height: 1.6;
+  }
+
+  .hero-txt {
+    font-size: rem(14);
+    letter-spacing: .06em;
+    line-height: 1.93;
+    margin-top: rem(16);
+  }
+
+  .hero-btns {
+    flex-direction: column;
+    margin-top: rem(24);
+
+    & .btn {
+      width: 100%;
+    }
+  }
+
+  .hero-img img {
+    aspect-ratio: 335 / 280;
+  }
+
+  .top-sec {
+    padding: rem(52) 0 rem(56);
+  }
+
+  .sec01-list {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .sec01-item {
+    display: grid;
+    grid-template-columns: rem(34) 1fr;
+    column-gap: rem(14);
+    padding: rem(22) 0;
+    border-top: none;
+
+    & + & {
+      border-top: 1px solid var(--color_border);
+    }
+  }
+
+  .sec01-num {
+    grid-row: span 2;
+    font-size: rem(24);
+    line-height: 1.3;
+  }
+
+  .sec01-ttl {
+    margin-top: 0;
+    font-size: rem(16);
+    line-height: 1.7;
+  }
+
+  .sec01-txt {
+    margin-top: rem(4);
+    font-size: rem(14);
+  }
+
+  .sec03-btn {
+    margin-top: rem(32);
+  }
+}

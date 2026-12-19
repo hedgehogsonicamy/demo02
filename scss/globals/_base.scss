@@ -1,0 +1,88 @@
+@use "../foundation/variables" as *;
+
+/*-----------------------------------------------------------
+Base
+-----------------------------------------------------------*/
+
+body {
+  color: var(--color_text);
+  font-family: var(--font_base);
+  font-size: var(--font_size);
+  font-weight: var(--font_weight);
+  letter-spacing: var(--letter_spacing);
+  line-height: var(--line_height);
+  position: relative;
+  z-index: 0;
+  background: var(--color_base);
+  // カンプはプロポーショナル詰め（palt）なしで組まれているため解除
+  font-feature-settings: normal;
+}
+
+address {
+  font-style: normal;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font_jp);
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.5;
+}
+
+[lang="en"] {
+  font-family: var(--font_en);
+}
+
+.link {
+  display: inline-block;
+  text-decoration: underline;
+  word-break: break-all;
+  position: relative;
+  text-wrap: pretty;
+
+  @media (any-hover: hover) {
+    &:hover {
+      text-decoration: none;
+    }
+  }
+}
+
+.no-link {
+  pointer-events: none;
+}
+
+a[href^="tel"] {
+  cursor: default;
+}
+
+:target {
+  scroll-margin-top: 110px;
+}
+
+@media (max-width: $sp) {
+  :target {
+    scroll-margin-top: 80px;
+  }
+}
+
+// コンテンツ幅 1040px（カンプ：左右 200px / SP：左右 20px）
+.container {
+  margin: 0 auto;
+  max-width: calc(1040px + 40px);
+  padding-inline: 20px;
+  width: 100%;
+
+  &.narrow {
+    max-width: calc(900px + 40px);
+  }
+}
+
+// ベージュ地のセクション
+.bg-beige {
+  background: var(--color_bg);
+}
+
+// ドロワー展開時のスクロール固定
+html.is-open {
+  overflow: hidden;
+}

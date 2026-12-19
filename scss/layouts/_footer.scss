@@ -1,0 +1,119 @@
+@use "../foundation/variables" as *;
+
+/*-----------------------------------------------------------
+CTA（フッター上の相談導線）
+-----------------------------------------------------------*/
+
+.f-cta {
+  padding: rem(52) 0;
+  background: var(--color_primary);
+  text-align: center;
+}
+
+.f-cta-ttl {
+  color: var(--color_white);
+  font-size: rem(22);
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: rem(22);
+}
+
+.f-cta .btn {
+  min-width: rem(224);
+}
+
+/*-----------------------------------------------------------
+Footer
+-----------------------------------------------------------*/
+
+.footer {
+  padding: rem(50) 0 rem(30);
+  background: var(--color_primary_dark);
+  color: var(--color_footer_text);
+}
+
+.f-logo {
+  & .logo-txt {
+    color: var(--color_white);
+  }
+
+  & .logo-sub {
+    color: #5E6778;
+  }
+}
+
+.f-info {
+  margin-top: rem(12);
+  font-size: rem(13);
+  line-height: 1.8;
+
+  & a {
+    color: inherit;
+    white-space: nowrap;
+  }
+}
+
+.f-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: rem(6) rem(20);
+  margin-top: rem(18);
+
+  & a {
+    font-size: rem(14);
+    line-height: 1.6;
+    transition: color .3s;
+
+    @media (any-hover: hover) {
+      &:hover {
+        color: var(--color_white);
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+.f-notice {
+  margin-top: rem(18);
+  padding: rem(12) rem(17);
+  border: 1px solid #687784;
+  border-radius: 6px;
+  color: var(--color_white);
+  font-size: rem(13);
+  line-height: 1.8;
+}
+
+.copyright {
+  margin-top: rem(20);
+  color: var(--color_footer_sub);
+  font-size: rem(12);
+  line-height: 1.6;
+
+  & small {
+    font-size: inherit;
+  }
+}
+
+@media (max-width: $sp) {
+  .f-cta {
+    padding: rem(56) 0;
+  }
+
+  .f-cta-ttl {
+    padding-inline: rem(20);
+    font-size: rem(21);
+    margin-bottom: rem(20);
+  }
+
+  .footer {
+    padding: rem(48) 0 rem(32);
+  }
+
+  .f-links {
+    gap: rem(8) rem(20);
+
+    & a {
+      font-size: rem(13);
+    }
+  }
+}

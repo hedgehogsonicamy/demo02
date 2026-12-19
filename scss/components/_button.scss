@@ -1,0 +1,70 @@
+@use "../foundation/variables" as *;
+
+/*-----------------------------------------------------------
+ボタン
+-----------------------------------------------------------*/
+// 基本形 .btn ＋ 色 modifier（.orange / .navy / .white）を併記
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: rem(53);
+  padding: rem(8) rem(30);
+  border: 1px solid transparent;
+  border-radius: 4px;
+  font-size: rem(15);
+  font-weight: 700;
+  letter-spacing: .03em;
+  line-height: 1.4;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color .3s, color .3s, border-color .3s, opacity .3s;
+
+  &.orange {
+    background: var(--color_secondary);
+    color: var(--color_white);
+  }
+
+  &.navy {
+    background: var(--color_primary);
+    color: var(--color_white);
+  }
+
+  &.white {
+    background: var(--color_white);
+    color: var(--color_primary);
+  }
+
+  &.large {
+    min-width: rem(240);
+    min-height: rem(57);
+  }
+
+  @media (any-hover: hover) {
+    &:hover {
+      opacity: .85;
+    }
+
+    &.white:hover {
+      opacity: 1;
+      background: var(--color_bg);
+    }
+  }
+}
+
+.btn-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: rem(12);
+
+  &.center {
+    justify-content: center;
+  }
+}
+
+@media (max-width: $sp) {
+  .btn {
+    font-size: rem(14);
+  }
+}

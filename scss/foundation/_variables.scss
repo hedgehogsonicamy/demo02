@@ -1,0 +1,84 @@
+@use "sass:math";
+
+// ====================================================
+// 【rem関数】
+// ====================================================
+// 使い方：rem(16) → 1rem, rem(14) → 0.875rem
+// 例：font-size: rem(14);
+
+$baseFontSize: 16;
+@function rem($pixels) {
+  @return math.div($pixels, $baseFontSize) * 1rem;
+}
+
+// ====================================================
+// ブレイクポイント
+// ====================================================
+// カンプ：PC 1440px / SP 375px（いずれも等倍）。SP切替は 768px。
+
+$tab: 1024px;
+$sp: 768px;
+
+/* ====================================================
+【色設定】
+==================================================== */
+// カンプ画像のピクセル実測値
+
+:root {
+  --color_base: #fff;
+  --color_text: #2B2B2B;
+  --color_text_sub: #6B7280;
+  --color_link: #23405A;
+  --color_border: #E3DED2;
+  --color_primary: #23405A; // ネイビー
+  --color_primary_dark: #182F43; // フッター
+  --color_secondary: #C97A2B; // オレンジ
+  --color_secondary_light: #E8B27D; // ネイビー地の英字見出し
+  --color_bg: #F7F5F0; // ベージュ
+  --color_on_primary: #D7E0E8; // ネイビー地の本文
+  --color_footer_text: #C9D4DE;
+  --color_footer_sub: #8FA3B3;
+  --color_breadcrumb: #858A91;
+  --color_input_border: #D5D9DE;
+  --color_white: #fff;
+  --color_black: #2B2B2B;
+  --color_gray: #E0E0E0;
+  --color_gray_light: #F6F6F6;
+  --color_gray_dark: #777;
+}
+
+/* ====================================================
+【アニメーション】
+==================================================== */
+:root {
+  --ease: cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+/* ====================================================
+【サイト全体の設定】
+==================================================== */
+
+:root {
+  --font_base:
+  "Noto Sans JP",
+  "Hiragino Kaku Gothic ProN",
+  "Hiragino Sans",
+  "Yu Gothic",
+  Meiryo,
+  sans-serif;
+  --font_jp: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  --font_en: "Noto Sans JP", "Helvetica Neue", Arial, sans-serif;
+  --font_weight: 400;
+  --font_size: #{rem(16)};
+  --line_height: 1.8;
+  --letter_spacing: 0;
+  --header_height: 77px;
+}
+
+@media (max-width: $sp) {
+  :root {
+    --font_size: #{rem(15)};
+    --line_height: 1.8;
+    --header_height: 65px;
+  }
+}

@@ -1,0 +1,28 @@
+<header class="header">
+  <div class="container h-inner">
+    <div class="h-logo">
+      {{>logo}}
+    </div>
+    <nav class="gnavi" aria-label="グローバルナビゲーション">
+      <ul class="gnavi-links">
+        {{#each site.nav}}
+        <li><a href="{{@root.root}}{{href}}"{{#if (eq key @root.page.nav)}} aria-current="page"{{/if}}>{{label}}</a></li>
+        {{/each}}
+      </ul>
+    </nav>
+    <a href="{{root}}contact/" class="btn-contact"{{#if (eq page.nav "contact")}} aria-current="page"{{/if}}>お問い合わせ</a>
+    <button type="button" class="sp-menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="sp-navi">
+      <span class="sp-menu-btn-line"><span></span><span></span><span></span></span>
+    </button>
+  </div>
+  <nav class="sp-navi-drawer" id="sp-navi" aria-label="スマートフォン用メニュー">
+    <ul class="sp-navi-links">
+      {{#each site.nav}}
+      <li><a href="{{@root.root}}{{href}}"{{#if (eq key @root.page.nav)}} aria-current="page"{{/if}}>{{label}}</a></li>
+      {{/each}}
+    </ul>
+    <div class="sp-navi-btn">
+      <a href="{{root}}contact/" class="btn orange">お問い合わせ</a>
+    </div>
+  </nav>
+</header>

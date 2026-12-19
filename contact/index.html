@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お問い合わせ｜あおぞらリフォーム</title>
+  <meta name="description" content="リフォームのご相談、現地調査・お見積もりのご依頼はこちらから。現地調査・お見積もりは無料です。">
+  <link rel="canonical" href="https://aozora-reform.example/contact/">
+  
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="あおぞらリフォーム">
+  <meta property="og:title" content="お問い合わせ｜あおぞらリフォーム">
+  <meta property="og:description" content="リフォームのご相談、現地調査・お見積もりのご依頼はこちらから。現地調査・お見積もりは無料です。">
+  <meta property="og:url" content="https://aozora-reform.example/contact/">
+  <meta property="og:image" content="https://aozora-reform.example/images/share/ogp.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  
+  <link rel="icon" href="../images/share/favicon.ico" sizes="any">
+  <link rel="icon" href="../images/share/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../images/share/apple-touch-icon.png">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/behavior.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container h-inner">
+      <div class="h-logo">
+        <a href="../" class="logo">
+          <img src="../images/share/logo-mark.svg" alt="" width="30" height="30" class="logo-mark">
+          <span class="logo-txt">あおぞらリフォーム<span class="logo-sub" lang="en">AOZORA REFORM</span></span>
+        </a>
+      </div>
+      <nav class="gnavi" aria-label="グローバルナビゲーション">
+        <ul class="gnavi-links">
+          <li><a href="../">トップ</a></li>
+          <li><a href="../company/">会社概要</a></li>
+          <li><a href="../service/">サービス</a></li>
+          <li><a href="../works/">施工事例</a></li>
+          <li><a href="../news/">お知らせ</a></li>
+          <li><a href="../blog/">ブログ</a></li>
+        </ul>
+      </nav>
+      <a href="../contact/" class="btn-contact" aria-current="page">お問い合わせ</a>
+      <button type="button" class="sp-menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="sp-navi">
+        <span class="sp-menu-btn-line"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+    <nav class="sp-navi-drawer" id="sp-navi" aria-label="スマートフォン用メニュー">
+      <ul class="sp-navi-links">
+        <li><a href="../">トップ</a></li>
+        <li><a href="../company/">会社概要</a></li>
+        <li><a href="../service/">サービス</a></li>
+        <li><a href="../works/">施工事例</a></li>
+        <li><a href="../news/">お知らせ</a></li>
+        <li><a href="../blog/">ブログ</a></li>
+      </ul>
+      <div class="sp-navi-btn">
+        <a href="../contact/" class="btn orange">お問い合わせ</a>
+      </div>
+    </nav>
+  </header>
+
+  <main aria-labelledby="page-ttl">
+    <div class="page-hero">
+      <div class="container">
+        <hgroup>
+          <p class="page-hero-en" lang="en">CONTACT</p>
+          <h1 class="page-hero-ttl" id="page-ttl">お問い合わせ</h1>
+        </hgroup>
+      </div>
+    </div>
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <div class="container">
+        <ol>
+          <li><a href="../">トップ</a></li>
+          <li><span aria-current="page">お問い合わせ</span></li>
+        </ol>
+      </div>
+    </nav>
+    <div class="under bg-beige">
+      <div class="container">
+        <p class="under-lead">リフォームのご相談、現地調査・お見積もりのご依頼はこちらからお送りください。2営業日以内にご返信します。</p>
+        <div class="contact-box">
+          <form class="contact-form" id="contact-form" action="../contact/confirm/" method="post" novalidate>
+            <div class="form-item">
+              <label class="form-label" for="f-name">お名前<span class="form-badge">必須</span></label>
+              <input type="text" class="form-input" id="f-name" name="name" placeholder="例）青空 太郎" autocomplete="name" required>
+              <p class="form-error" id="f-name-error">お名前を入力してください。</p>
+            </div>
+            <div class="form-item">
+              <label class="form-label" for="f-tel">電話番号<span class="form-badge">必須</span></label>
+              <input type="tel" class="form-input" id="f-tel" name="tel" placeholder="例）000-0000-0000" autocomplete="tel" inputmode="tel" pattern="[0-9０-９\-－]{10,13}" required>
+              <p class="form-error" id="f-tel-error">電話番号を正しく入力してください。</p>
+            </div>
+            <div class="form-item">
+              <label class="form-label" for="f-email">メールアドレス<span class="form-badge">必須</span></label>
+              <input type="email" class="form-input" id="f-email" name="email" placeholder="例）example@example.com" autocomplete="email" required>
+              <p class="form-error" id="f-email-error">メールアドレスを正しく入力してください。</p>
+            </div>
+            <div class="form-item">
+              <label class="form-label" for="f-category">ご相談内容の種別<span class="form-badge">必須</span></label>
+              <select class="form-select" id="f-category" name="category" required>
+                <option value="" selected disabled>選択してください</option>
+                <option value="キッチン">キッチン</option>
+                <option value="浴室・洗面">浴室・洗面</option>
+                <option value="トイレ">トイレ</option>
+                <option value="外壁・屋根">外壁・屋根</option>
+                <option value="バリアフリー">バリアフリー</option>
+                <option value="全面リフォーム">全面リフォーム</option>
+                <option value="その他">その他</option>
+              </select>
+              <p class="form-error" id="f-category-error">ご相談内容の種別を選択してください。</p>
+            </div>
+            <div class="form-item">
+              <label class="form-label" for="f-message">ご相談内容<span class="form-badge">必須</span></label>
+              <textarea class="form-textarea" id="f-message" name="message" placeholder="ご相談内容をご入力ください" rows="6" required></textarea>
+              <p class="form-error" id="f-message-error">ご相談内容を入力してください。</p>
+            </div>
+            <fieldset class="form-item">
+              <legend class="form-label">ご希望の連絡方法<span class="form-badge optional">任意</span></legend>
+              <div class="form-radios">
+                <label><input type="radio" name="method" value="電話">電話</label>
+                <label><input type="radio" name="method" value="メール">メール</label>
+              </div>
+            </fieldset>
+            <p class="form-note">このフォームは自主制作デモです。送信しても実際の相談は行われません。</p>
+            <div class="btn-wrap center form-submit">
+              <button type="submit" class="btn orange large">入力内容を確認する</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <aside class="f-cta" aria-labelledby="f-cta-ttl">
+    <div class="container">
+      <h2 class="f-cta-ttl" id="f-cta-ttl">リフォームのご相談は、現地調査・お見積もり無料です</h2>
+      <a href="../contact/" class="btn orange">お問い合わせフォームへ</a>
+    </div>
+  </aside>
+  <footer class="footer">
+    <div class="container">
+      <div class="f-logo">
+        <a href="../" class="logo">
+          <img src="../images/share/logo-mark-footer.svg" alt="" width="30" height="30" class="logo-mark">
+          <span class="logo-txt">あおぞらリフォーム<span class="logo-sub" lang="en">AOZORA REFORM</span></span>
+        </a>
+      </div>
+      <address class="f-info">
+        株式会社あおぞらリフォーム<br>
+        〒000-0000 ○○県○○市○○町1-2-3（架空） ／ 電話 <a href="tel:000-0000-0000">000-0000-0000</a><br>
+        営業時間 9:00〜18:00（日曜・祝日 定休） ／ 対応エリア：○○市を中心に車で60分圏内
+      </address>
+      <nav aria-label="フッターナビゲーション">
+        <ul class="f-links">
+          <li><a href="../">トップ</a></li>
+          <li><a href="../company/">会社概要</a></li>
+          <li><a href="../service/">サービス</a></li>
+          <li><a href="../works/">施工事例</a></li>
+          <li><a href="../news/">お知らせ</a></li>
+          <li><a href="../blog/">ブログ</a></li>
+          <li><a href="../contact/">お問い合わせ</a></li>
+          <li><a href="../privacy-policy/">プライバシーポリシー</a></li>
+        </ul>
+      </nav>
+      <p class="f-notice">このサイトは自主制作デモ（架空の企業）です。実在の企業ではありません。</p>
+      <p class="copyright"><small lang="en">&copy; Aozora Reform (Demo)</small></p>
+    </div>
+  </footer>
+</body>
+</html>

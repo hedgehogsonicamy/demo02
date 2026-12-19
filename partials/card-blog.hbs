@@ -1,0 +1,15 @@
+<article class="card card-blog">
+  <a href="{{@root.root}}blog/{{slug}}/" class="card-link">
+    <div class="card-img">
+      <img src="{{@root.root}}images/{{img}}" alt="" width="1868" height="600" loading="lazy">
+    </div>
+    <div class="card-body">
+      <div class="post-meta">
+        <span class="tag">{{cat}}</span>
+        <time datetime="{{date}}">{{dateDot}}</time>
+      </div>
+      <h3 class="card-ttl">{{title}}</h3>
+      <p class="card-txt">{{excerpt}}</p>
+    </div>
+  </a>
+</article>

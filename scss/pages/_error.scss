@@ -1,0 +1,162 @@
+@use "../foundation/variables" as *;
+
+/*-----------------------------------------------------------
+404
+-----------------------------------------------------------*/
+
+.error {
+  padding: rem(145) 0 rem(150);
+  background: var(--color_bg);
+  text-align: center;
+}
+
+.error-num {
+  display: block;
+  color: var(--color_secondary);
+  font-size: rem(64);
+  font-weight: 700;
+  letter-spacing: .02em;
+  line-height: 1.2;
+}
+
+.error-ttl {
+  margin-top: rem(25);
+  color: var(--color_primary);
+  font-size: rem(24);
+}
+
+.error-txt {
+  margin-top: rem(12);
+  color: var(--color_text_sub);
+  font-size: rem(16);
+}
+
+.error .btn-wrap {
+  margin-top: rem(28);
+}
+
+/*-----------------------------------------------------------
+検索結果
+-----------------------------------------------------------*/
+
+.search-form {
+  display: flex;
+  gap: rem(10);
+
+  & .form-input {
+    flex: 1;
+  }
+
+  & .btn {
+    width: rem(90);
+    min-height: rem(52);
+    padding: 0;
+  }
+}
+
+.search-result {
+  margin-top: rem(27);
+}
+
+.search-empty {
+  padding: rem(48) rem(40);
+  background: var(--color_white);
+  border: 1px solid var(--color_border);
+  border-radius: 10px;
+  text-align: center;
+
+  & h2 {
+    color: var(--color_primary);
+    font-size: rem(17);
+  }
+
+  & p {
+    margin-top: rem(8);
+    color: var(--color_text_sub);
+    font-size: rem(15);
+  }
+
+  & .btn-wrap {
+    margin-top: rem(22);
+  }
+}
+
+.search-count {
+  color: var(--color_text_sub);
+  font-size: rem(14);
+  margin-bottom: rem(8);
+}
+
+.search-list {
+  background: var(--color_white);
+  border: 1px solid var(--color_border);
+  border-radius: 10px;
+  overflow: hidden;
+
+  & li + li {
+    border-top: 1px solid var(--color_border);
+  }
+
+  & a {
+    display: block;
+    padding: rem(20) rem(24);
+    transition: background-color .3s;
+
+    @media (any-hover: hover) {
+      &:hover {
+        background: var(--color_bg);
+      }
+    }
+  }
+}
+
+.search-list-ttl {
+  margin-top: rem(6);
+  color: var(--color_primary);
+  font-size: rem(16);
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.search-list-txt {
+  margin-top: rem(4);
+  color: var(--color_text_sub);
+  font-size: rem(14);
+  line-height: 1.8;
+}
+
+@media (max-width: $sp) {
+  .error {
+    padding: rem(118) 0 rem(118);
+  }
+
+  .error-ttl {
+    margin-top: rem(18);
+    font-size: rem(22);
+  }
+
+  .error-txt {
+    font-size: rem(15);
+  }
+
+  .error .btn-wrap {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .search-empty {
+    padding: rem(36) rem(20);
+
+    & h2 {
+      font-size: rem(16);
+    }
+
+    & p {
+      font-size: rem(14);
+    }
+  }
+
+  .search-list a {
+    padding: rem(18) rem(18);
+  }
+}

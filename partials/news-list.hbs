@@ -1,0 +1,10 @@
+<ul class="news-list">
+  {{#each items}}
+  <li>
+    <a href="{{@root.root}}news/{{slug}}/">
+      <span class="post-meta"><time datetime="{{date}}">{{dateDot}}</time><span class="tag">{{cat}}</span></span>
+      <span class="news-list-ttl">{{title}}</span>
+    </a>
+  </li>
+  {{/each}}
+</ul>

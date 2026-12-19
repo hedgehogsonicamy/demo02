@@ -1,0 +1,153 @@
+@use "../foundation/variables" as *;
+
+/*-----------------------------------------------------------
+フォーム
+-----------------------------------------------------------*/
+
+.form-item {
+  & + & {
+    margin-top: rem(24);
+  }
+}
+
+fieldset.form-item {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+
+.form-label {
+  display: flex;
+  align-items: center;
+  gap: rem(8);
+  margin-bottom: rem(8);
+  color: var(--color_primary);
+  font-size: rem(14);
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.form-badge {
+  display: inline-block;
+  padding: 0 rem(8);
+  background: var(--color_secondary);
+  border-radius: 3px;
+  color: var(--color_white);
+  font-size: rem(11);
+  font-weight: 700;
+  line-height: 1.6;
+
+  &.optional {
+    background: var(--color_text_sub);
+  }
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  display: block;
+  width: 100%;
+  min-height: rem(52);
+  padding: rem(12) rem(14);
+  background: var(--color_white);
+  border: 1px solid var(--color_input_border);
+  border-radius: 4px;
+  font-size: rem(15);
+  line-height: 1.6;
+  transition: border-color .3s;
+
+  &::placeholder {
+    color: #9AA0A8;
+  }
+
+  &:focus {
+    border-color: var(--color_primary);
+    outline: 2px solid rgba(35, 64, 90, .2);
+    outline-offset: 0;
+  }
+}
+
+.form-select {
+  min-height: rem(48);
+  padding-right: rem(40);
+  appearance: none;
+  background: var(--color_white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%232B2B2B' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 12px center / 10px auto;
+
+  &:invalid {
+    color: #9AA0A8;
+  }
+
+  & option {
+    color: var(--color_text);
+  }
+}
+
+.form-textarea {
+  min-height: rem(150);
+  resize: vertical;
+}
+
+.form-radios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: rem(8) rem(22);
+  font-size: rem(14);
+
+  & label {
+    display: inline-flex;
+    align-items: center;
+    gap: rem(4);
+    cursor: pointer;
+  }
+
+  & input {
+    accent-color: var(--color_primary);
+    width: rem(14);
+    height: rem(14);
+  }
+}
+
+.form-note {
+  margin-top: rem(24);
+  padding: rem(14) rem(17);
+  background: var(--color_bg);
+  border: 1px solid var(--color_border);
+  border-radius: 6px;
+  font-size: rem(13);
+  line-height: 1.7;
+}
+
+.form-submit {
+  margin-top: rem(22);
+}
+
+.form-error {
+  display: none;
+  margin-top: rem(6);
+  color: #C0392B;
+  font-size: rem(13);
+
+  &.is-show {
+    display: block;
+  }
+}
+
+.form-input.is-invalid,
+.form-select.is-invalid,
+.form-textarea.is-invalid {
+  border-color: #C0392B;
+}
+
+@media (max-width: $sp) {
+  .form-item {
+    & + & {
+      margin-top: rem(22);
+    }
+  }
+
+  .form-input,
+  .form-select,
+  .form-textarea {
+    font-size: rem(16); // iOS のズーム防止
+  }
+}

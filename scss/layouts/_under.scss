@@ -1,0 +1,104 @@
+@use "../foundation/variables" as *;
+
+/*-----------------------------------------------------------
+下層ページ共通（ページタイトル・パンくず・本文エリア）
+-----------------------------------------------------------*/
+
+.page-hero {
+  padding: rem(66) 0 rem(61);
+  background: var(--color_primary);
+}
+
+.page-hero-en {
+  display: block;
+  color: var(--color_secondary_light);
+  font-size: rem(12);
+  font-weight: 700;
+  letter-spacing: .3em;
+  line-height: 1.5;
+  margin-bottom: rem(8);
+}
+
+.page-hero-ttl {
+  color: var(--color_white);
+  font-size: rem(36);
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.breadcrumb {
+  padding-top: rem(14);
+  background: var(--color_bg);
+
+  & ol {
+    display: flex;
+    flex-wrap: wrap;
+    color: var(--color_breadcrumb);
+    font-size: rem(13);
+    line-height: 1.6;
+  }
+
+  & li:not(:last-child)::after {
+    content: ">";
+    margin: 0 rem(4);
+  }
+
+  & a {
+    @media (any-hover: hover) {
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+.under {
+  padding: rem(80) 0;
+}
+
+// セクション間の余白（下層）
+.under-sec + .under-sec {
+  margin-top: rem(60);
+}
+
+.under-lead {
+  margin-bottom: rem(28);
+  font-size: rem(16);
+  line-height: 1.8;
+}
+
+@media (max-width: $sp) {
+  .page-hero {
+    padding: rem(50) 0 rem(46);
+  }
+
+  .page-hero-en {
+    font-size: rem(11);
+    margin-bottom: rem(4);
+  }
+
+  .page-hero-ttl {
+    font-size: rem(26);
+  }
+
+  .breadcrumb {
+    padding-top: rem(12);
+
+    & ol {
+      font-size: rem(12);
+    }
+  }
+
+  .under {
+    padding: rem(56) 0 rem(64);
+  }
+
+  .under-sec + .under-sec {
+    margin-top: rem(56);
+  }
+
+  .under-lead {
+    font-size: rem(15);
+    margin-bottom: rem(24);
+  }
+}

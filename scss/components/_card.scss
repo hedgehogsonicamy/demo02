@@ -1,0 +1,171 @@
+@use "../foundation/variables" as *;
+
+/*-----------------------------------------------------------
+カード（サービス／施工事例／ブログ）
+-----------------------------------------------------------*/
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: rem(22) rem(21);
+
+  &.col2 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: rem(22);
+  }
+}
+
+.card {
+  height: 100%;
+  background: var(--color_white);
+  border: 1px solid var(--color_border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  @media (any-hover: hover) {
+    & .card-img img {
+      transition: transform .5s var(--ease);
+    }
+
+    &:hover .card-img img {
+      transform: scale(1.04);
+    }
+
+    &:hover .card-ttl {
+      color: var(--color_secondary);
+    }
+  }
+}
+
+.card-img {
+  aspect-ratio: 332 / 190;
+  overflow: hidden;
+
+  & img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.card-body {
+  padding: rem(16) rem(20) rem(20);
+}
+
+.card-ttl {
+  color: var(--color_primary);
+  font-size: rem(17);
+  font-weight: 700;
+  line-height: 1.6;
+  transition: color .3s;
+}
+
+.card-txt {
+  color: var(--color_text_sub);
+  font-size: rem(14);
+  line-height: 1.82;
+  margin-top: rem(6);
+}
+
+.card-price {
+  color: var(--color_text_sub);
+  font-size: rem(12);
+  line-height: 1.6;
+  margin-top: rem(8);
+
+  & strong {
+    font-size: rem(14);
+    font-weight: 700;
+    margin-right: rem(6);
+  }
+}
+
+// 施工事例カード
+.card-works {
+  & .card-body {
+    padding: rem(22) rem(20) rem(20);
+  }
+
+  & .tag {
+    margin-bottom: rem(8);
+  }
+
+  & .card-ttl {
+    font-size: rem(16);
+  }
+
+  & .card-txt {
+    margin-top: rem(6);
+  }
+}
+
+// ブログカード
+.card-blog {
+  & .card-img {
+    aspect-ratio: 508 / 190;
+  }
+
+  & .card-body {
+    padding: rem(20) rem(20) rem(20);
+  }
+
+  & .card-ttl {
+    font-size: rem(16);
+    margin-top: rem(10);
+  }
+}
+
+/*-----------------------------------------------------------
+タグ（ピル型ラベル）
+-----------------------------------------------------------*/
+
+.tag {
+  display: inline-block;
+  padding: rem(1) rem(10);
+  background: var(--color_bg);
+  border: 1px solid var(--color_border);
+  border-radius: 999px;
+  color: var(--color_primary);
+  font-size: rem(11);
+  font-weight: 700;
+  line-height: 1.9;
+  white-space: nowrap;
+}
+
+// 日付＋タグ
+.post-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: rem(4) rem(10);
+  color: var(--color_text_sub);
+  font-size: rem(13);
+  line-height: 1.6;
+
+  &.reverse {
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+  }
+}
+
+@media (max-width: $sp) {
+  .card-grid,
+  .card-grid.col2 {
+    grid-template-columns: 1fr;
+    gap: rem(22);
+  }
+
+  .card-ttl {
+    font-size: rem(16);
+  }
+
+  .card-blog .card-img {
+    aspect-ratio: 332 / 190;
+  }
+}

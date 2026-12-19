@@ -1,0 +1,141 @@
+@use "../foundation/variables" as *;
+
+/*-----------------------------------------------------------
+お知らせ一覧
+-----------------------------------------------------------*/
+
+.news-list {
+  & li {
+    border-bottom: 1px solid var(--color_border);
+  }
+
+  & a {
+    display: grid;
+    grid-template-columns: rem(256) 1fr;
+    align-items: center;
+    min-height: rem(61);
+    padding: rem(14) rem(4);
+    transition: background-color .3s;
+
+    @media (any-hover: hover) {
+      &:hover {
+        background: rgba(255, 255, 255, .6);
+      }
+
+      &:hover .news-list-ttl {
+        color: var(--color_secondary);
+      }
+    }
+  }
+}
+
+.news-list-ttl {
+  color: var(--color_text);
+  font-size: rem(16);
+  line-height: 1.6;
+  transition: color .3s;
+}
+
+/*-----------------------------------------------------------
+ページ送り
+-----------------------------------------------------------*/
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: rem(9);
+  margin-top: rem(36);
+
+  & a,
+  & span {
+    display: grid;
+    place-items: center;
+    width: rem(37);
+    height: rem(37);
+    background: var(--color_white);
+    border: 1px solid var(--color_border);
+    border-radius: 4px;
+    color: var(--color_text);
+    font-size: rem(14);
+    line-height: 1;
+    transition: background-color .3s, color .3s;
+  }
+
+  & .is-current {
+    background: var(--color_primary);
+    border-color: var(--color_primary);
+    color: var(--color_white);
+  }
+
+  & .is-disabled {
+    color: var(--color_border);
+  }
+
+  @media (any-hover: hover) {
+    & a:hover {
+      background: var(--color_primary);
+      border-color: var(--color_primary);
+      color: var(--color_white);
+    }
+  }
+}
+
+/*-----------------------------------------------------------
+カテゴリ絞り込み（ピル型ボタン）
+-----------------------------------------------------------*/
+
+.filter-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: rem(10);
+  margin-bottom: rem(27);
+
+  & a {
+    display: inline-flex;
+    align-items: center;
+    height: rem(40);
+    padding: 0 rem(19);
+    background: var(--color_white);
+    border: 1px solid var(--color_border);
+    border-radius: 999px;
+    color: var(--color_text);
+    font-size: rem(14);
+    line-height: 1;
+    transition: background-color .3s, color .3s, border-color .3s;
+
+    &.is-current {
+      background: var(--color_primary);
+      border-color: var(--color_primary);
+      color: var(--color_white);
+    }
+
+    @media (any-hover: hover) {
+      &:hover {
+        border-color: var(--color_primary);
+      }
+    }
+  }
+}
+
+@media (max-width: $sp) {
+  .news-list {
+    & a {
+      grid-template-columns: 1fr;
+      gap: rem(6);
+      padding: rem(14) rem(4) rem(16);
+    }
+  }
+
+  .news-list-ttl {
+    font-size: rem(15);
+  }
+
+  .pagination {
+    margin-top: rem(32);
+  }
+
+  .filter-list {
+    gap: rem(10);
+    margin-bottom: rem(24);
+  }
+}

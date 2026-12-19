@@ -1,0 +1,22 @@
+<div class="page-hero">
+  <div class="container">
+    <hgroup>
+      <p class="page-hero-en" lang="en">{{hero.en}}</p>
+      <h1 class="page-hero-ttl" id="page-ttl">{{hero.ttl}}</h1>
+    </hgroup>
+  </div>
+</div>
+<nav class="breadcrumb" aria-label="パンくずリスト">
+  <div class="container">
+    <ol>
+      <li><a href="{{root}}">トップ</a></li>
+      {{#each crumbs}}
+      {{#if href}}
+      <li><a href="{{@root.root}}{{href}}">{{label}}</a></li>
+      {{else}}
+      <li><span aria-current="page">{{label}}</span></li>
+      {{/if}}
+      {{/each}}
+    </ol>
+  </div>
+</nav>

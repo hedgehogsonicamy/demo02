@@ -1,0 +1,74 @@
+@use "../foundation/variables" as *;
+
+/*-----------------------------------------------------------
+お問い合わせ（入力・確認・完了）
+-----------------------------------------------------------*/
+
+.contact-box {
+  padding: rem(40) rem(48) rem(40);
+  background: var(--color_white);
+  border: 1px solid var(--color_border);
+  border-radius: 10px;
+}
+
+.confirm-table {
+  & td {
+    white-space: pre-wrap;
+  }
+}
+
+.confirm-btns {
+  margin-top: rem(28);
+
+  & .btn.white {
+    border-color: var(--color_primary);
+  }
+}
+
+.thanks-box {
+  text-align: center;
+
+  & h2 {
+    color: var(--color_primary);
+    font-size: rem(22);
+  }
+
+  & p {
+    margin-top: rem(14);
+    font-size: rem(15);
+    line-height: 1.9;
+  }
+
+  & .btn-wrap {
+    margin-top: rem(28);
+  }
+}
+
+@media (max-width: $sp) {
+  .contact-box {
+    padding: rem(28) rem(20) rem(32);
+  }
+
+  .contact-box .form-submit .btn,
+  .confirm-btns .btn {
+    width: 100%;
+  }
+
+  .confirm-table th {
+    width: 40%;
+    padding-inline: rem(12);
+  }
+
+  .confirm-table td {
+    padding-inline: rem(12);
+  }
+
+  .thanks-box {
+    text-align: left;
+
+    & h2 {
+      font-size: rem(19);
+      text-align: center;
+    }
+  }
+}

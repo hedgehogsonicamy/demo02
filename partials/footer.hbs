@@ -1,0 +1,29 @@
+{{#unless page.noCta}}
+<aside class="f-cta" aria-labelledby="f-cta-ttl">
+  <div class="container">
+    <h2 class="f-cta-ttl" id="f-cta-ttl">リフォームのご相談は、現地調査・お見積もり無料です</h2>
+    <a href="{{root}}contact/" class="btn orange">お問い合わせフォームへ</a>
+  </div>
+</aside>
+{{/unless}}
+<footer class="footer">
+  <div class="container">
+    <div class="f-logo">
+      {{>logo footer=true}}
+    </div>
+    <address class="f-info">
+      {{site.company}}<br>
+      {{site.address}} ／ 電話 <a href="tel:{{site.tel}}">{{site.tel}}</a><br>
+      営業時間 {{site.hours}} ／ 対応エリア：{{site.area}}
+    </address>
+    <nav aria-label="フッターナビゲーション">
+      <ul class="f-links">
+        {{#each site.footerNav}}
+        <li><a href="{{@root.root}}{{href}}">{{label}}</a></li>
+        {{/each}}
+      </ul>
+    </nav>
+    <p class="f-notice">このサイトは自主制作デモ（架空の企業）です。実在の企業ではありません。</p>
+    <p class="copyright"><small lang="en">&copy; Aozora Reform (Demo)</small></p>
+  </div>
+</footer>

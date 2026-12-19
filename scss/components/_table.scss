@@ -1,0 +1,52 @@
+@use "../foundation/variables" as *;
+
+/*-----------------------------------------------------------
+情報テーブル（会社情報・施工データ・入力内容確認）
+-----------------------------------------------------------*/
+
+.table-info {
+  background: var(--color_white);
+  border: 1px solid var(--color_border);
+  font-size: rem(14);
+  line-height: 1.7;
+
+  & th,
+  & td {
+    padding: rem(13) rem(16);
+    border-bottom: 1px solid var(--color_border);
+    text-align: left;
+    vertical-align: middle;
+  }
+
+  & th {
+    width: rem(240);
+    background: var(--color_bg);
+    border-right: 1px solid var(--color_border);
+    color: var(--color_primary);
+    font-weight: 700;
+  }
+
+  & td {
+    color: var(--color_text);
+    word-break: break-all;
+  }
+
+  & .price {
+    color: var(--color_secondary);
+    font-size: rem(18);
+    font-weight: 700;
+  }
+}
+
+@media (max-width: $sp) {
+  .table-info {
+    & th {
+      width: 32%;
+      padding: rem(14) rem(16);
+    }
+
+    & td {
+      padding: rem(14) rem(16);
+    }
+  }
+}

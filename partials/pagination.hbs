@@ -1,0 +1,17 @@
+{{#if pager.show}}
+<nav class="pagination" aria-label="ページ送り">
+  {{#if pager.prev}}
+  <a href="{{@root.root}}{{pager.prev}}" aria-label="前のページ">&lsaquo;</a>
+  {{/if}}
+  {{#each pager.pages}}
+  {{#if current}}
+  <span class="is-current" aria-current="page">{{num}}</span>
+  {{else}}
+  <a href="{{@root.root}}{{href}}">{{num}}</a>
+  {{/if}}
+  {{/each}}
+  {{#if pager.next}}
+  <a href="{{@root.root}}{{pager.next}}" aria-label="次のページ">&rsaquo;</a>
+  {{/if}}
+</nav>
+{{/if}}

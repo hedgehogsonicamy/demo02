@@ -1,0 +1,91 @@
+@use "../foundation/variables" as *;
+
+/*-----------------------------------------------------------
+会社概要
+-----------------------------------------------------------*/
+
+.message-inner {
+  display: grid;
+  grid-template-columns: 1fr rem(510);
+  align-items: start;
+  gap: rem(20);
+}
+
+.message-txt {
+  font-size: rem(16);
+  line-height: 1.83;
+
+  & p + p {
+    margin-top: rem(12);
+  }
+}
+
+.message-name {
+  margin-top: rem(18);
+  color: var(--color_primary);
+  font-size: rem(16);
+  font-weight: 700;
+
+  & small {
+    margin-left: rem(4);
+    color: var(--color_text_sub);
+    font-size: rem(12);
+    font-weight: 400;
+  }
+}
+
+.message-img {
+  border-radius: 10px;
+  overflow: hidden;
+
+  & img {
+    width: 100%;
+    aspect-ratio: 510 / 300;
+    object-fit: cover;
+  }
+}
+
+.history-list {
+  & div {
+    display: grid;
+    grid-template-columns: rem(88) 1fr;
+    align-items: center;
+    min-height: rem(58);
+    padding: rem(13) rem(4);
+    border-bottom: 1px solid var(--color_border);
+    font-size: rem(16);
+    line-height: 1.6;
+  }
+
+  & dt {
+    color: var(--color_secondary);
+    font-weight: 700;
+  }
+}
+
+@media (max-width: $sp) {
+  .message-inner {
+    grid-template-columns: 1fr;
+    gap: rem(24);
+  }
+
+  .message-img img {
+    aspect-ratio: auto;
+    height: rem(300);
+  }
+
+  .message-txt {
+    font-size: rem(15);
+    line-height: 1.8;
+  }
+
+  .message-name {
+    font-size: rem(15);
+  }
+
+  .history-list {
+    & div {
+      font-size: rem(15);
+    }
+  }
+}

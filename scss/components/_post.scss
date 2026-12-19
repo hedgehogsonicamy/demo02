@@ -1,0 +1,118 @@
+@use "../foundation/variables" as *;
+
+/*-----------------------------------------------------------
+記事本文（お知らせ詳細・ブログ詳細・プライバシーポリシー）
+-----------------------------------------------------------*/
+
+.post-box {
+  padding: rem(48) rem(52) rem(56);
+  background: var(--color_white);
+  border: 1px solid var(--color_border);
+  border-radius: 10px;
+}
+
+.post-ttl {
+  color: var(--color_primary);
+  font-size: rem(22);
+  font-weight: 700;
+  line-height: 1.6;
+  margin-top: rem(16);
+}
+
+.post-thumb {
+  margin-top: rem(10);
+  border-radius: 10px;
+  overflow: hidden;
+
+  & img {
+    width: 100%;
+    aspect-ratio: 934 / 300;
+    object-fit: cover;
+  }
+}
+
+.post-content {
+  margin-top: rem(8);
+  font-size: rem(16);
+  line-height: 1.8;
+
+  & p {
+    margin-top: rem(16);
+  }
+
+  & .post-thumb + p {
+    margin-top: rem(24);
+  }
+
+  & h2 {
+    margin-top: rem(40);
+    color: var(--color_primary);
+    font-size: rem(20);
+  }
+
+  & h3 {
+    margin-top: rem(30);
+    padding-left: rem(12);
+    border-left: 4px solid var(--color_secondary);
+    color: var(--color_primary);
+    font-size: rem(19);
+    line-height: 1.5;
+
+    & + p {
+      margin-top: rem(8);
+    }
+  }
+
+  & ul {
+    margin-top: rem(12);
+
+    & li {
+      position: relative;
+      padding-left: 1.1em;
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: .85em;
+        left: .2em;
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--color_secondary);
+      }
+    }
+  }
+
+  & > :first-child {
+    margin-top: 0;
+  }
+}
+
+.post-back {
+  margin-top: rem(27);
+}
+
+@media (max-width: $sp) {
+  .post-box {
+    padding: rem(28) rem(22) rem(32);
+  }
+
+  .post-ttl {
+    font-size: rem(22);
+    margin-top: rem(12);
+  }
+
+  .post-thumb img {
+    aspect-ratio: auto;
+    height: rem(300);
+  }
+
+  .post-content {
+    font-size: rem(15);
+    line-height: 1.8;
+
+    & h3 {
+      font-size: rem(19);
+    }
+  }
+}
