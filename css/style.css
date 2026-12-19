@@ -1430,8 +1430,176 @@ Top
   line-height: 1.85;
 }
 
+.sec03-list {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.sec03-main {
+  grid-row: span 2;
+}
+
+.sec03-main-link,
+.sec03-item-link {
+  display: flex;
+  height: 100%;
+  background: var(--color_white);
+  border: 1px solid var(--color_border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.sec03-main-link img,
+.sec03-item-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (any-hover: hover) {
+  .sec03-main-link img,
+  .sec03-item-link img {
+    transition: transform 0.5s var(--ease);
+  }
+  .sec03-main-link:hover img,
+  .sec03-item-link:hover img {
+    transform: scale(1.04);
+  }
+  .sec03-main-link:hover .sec03-main-ttl, .sec03-main-link:hover .sec03-item-ttl,
+  .sec03-item-link:hover .sec03-main-ttl,
+  .sec03-item-link:hover .sec03-item-ttl {
+    color: var(--color_secondary);
+  }
+}
+
+.sec03-main-link {
+  flex-direction: column;
+}
+
+.sec03-ba {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.25rem;
+  background: var(--color_white);
+}
+.sec03-ba::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 3px solid var(--color_white);
+  border-radius: 50%;
+  background: var(--color_secondary) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M4 2l4 4-4 4' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 0.75rem no-repeat;
+  translate: -50% -50%;
+}
+
+.sec03-ba-item {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+.sec03-ba-item figcaption {
+  position: absolute;
+  left: 0.625rem;
+  bottom: 0.625rem;
+  padding: 0.125rem 0.625rem;
+  border-radius: 999px;
+  background: var(--color_primary);
+  color: var(--color_white);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  line-height: 1.7;
+}
+.sec03-ba-item.after figcaption {
+  background: var(--color_secondary);
+}
+
+.sec03-main-body {
+  flex: 1;
+  padding: 1.5rem 1.75rem 1.75rem;
+}
+
+.sec03-main-ttl {
+  margin-top: 0.625rem;
+  color: var(--color_primary);
+  font-size: 1.25rem;
+  line-height: 1.6;
+  transition: color 0.3s;
+}
+
+.sec03-main-txt {
+  margin-top: 0.5rem;
+  color: var(--color_text_sub);
+  font-size: 0.875rem;
+  line-height: 1.85;
+}
+
+.sec03-spec {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin-top: 1rem;
+  padding-top: 0.875rem;
+  border-top: 1px solid var(--color_border);
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+.sec03-spec div {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.sec03-spec dt {
+  color: var(--color_text_sub);
+}
+.sec03-spec dd {
+  color: var(--color_primary);
+  font-weight: 700;
+}
+.sec03-spec strong {
+  color: var(--color_secondary);
+  font-size: 1rem;
+}
+
+.sec03-item-img {
+  flex-shrink: 0;
+  width: 42%;
+  overflow: hidden;
+}
+
+.sec03-item-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 1.25rem 1.375rem;
+}
+
+.sec03-item-ttl {
+  margin-top: 0.625rem;
+  color: var(--color_primary);
+  font-size: 1rem;
+  line-height: 1.6;
+  transition: color 0.3s;
+}
+
+.sec03-item-meta {
+  margin-top: 0.5rem;
+  color: var(--color_text_sub);
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+.sec03-item-meta strong {
+  color: var(--color_secondary);
+  font-size: 0.875rem;
+}
+
 .sec03-btn {
-  margin-top: 2.0625rem;
+  margin-top: 2.5rem;
 }
 
 @media (max-width: 1024px) {
@@ -1505,6 +1673,48 @@ Top
   .sec01-txt {
     margin-top: 0.25rem;
     font-size: 0.875rem;
+  }
+  .sec03-list {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+    gap: 1rem;
+  }
+  .sec03-main {
+    grid-row: auto;
+    margin-bottom: 0.5rem;
+  }
+  .sec03-ba::after {
+    width: 1.875rem;
+    height: 1.875rem;
+    background-size: 0.625rem;
+  }
+  .sec03-ba-item figcaption {
+    left: 0.5rem;
+    bottom: 0.5rem;
+    padding-inline: 0.5rem;
+    font-size: 0.625rem;
+  }
+  .sec03-main-body {
+    padding: 1.25rem 1.25rem 1.375rem;
+  }
+  .sec03-main-ttl {
+    font-size: 1.125rem;
+  }
+  .sec03-spec {
+    gap: 0.125rem 1.125rem;
+  }
+  .sec03-item-img {
+    width: 7.5rem;
+  }
+  .sec03-item-body {
+    padding: 0.875rem 1rem;
+  }
+  .sec03-item-ttl {
+    margin-top: 0.375rem;
+    font-size: 0.875rem;
+  }
+  .sec03-item-meta {
+    margin-top: 0.25rem;
   }
   .sec03-btn {
     margin-top: 2rem;
