@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  {{>head}}
+</head>
+<body>
+  {{>header}}
+
+  <main aria-labelledby="page-ttl">
+    {{>page-hero}}
+    <div class="under bg-beige">
+      <div class="container">
+        <article class="post-box" aria-labelledby="post-ttl">
+          <div class="post-meta">
+            <time datetime="{{item.date}}">{{item.dateDot}}</time>
+            <span class="tag">{{item.cat}}</span>
+          </div>
+          <h2 class="post-ttl" id="post-ttl">{{item.title}}</h2>
+          <div class="post-content">
+            {{#each item.body}}
+            <p>{{this}}</p>
+            {{/each}}
+          </div>
+        </article>
+        <div class="btn-wrap center post-back">
+          <a href="{{root}}news/" class="btn navy">お知らせ一覧へ戻る</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  {{>footer}}
+</body>
+</html>

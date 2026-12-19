@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  {{>head}}
+</head>
+<body>
+  {{>header}}
+
+  <main aria-labelledby="page-ttl">
+    {{>page-hero}}
+    <div class="under bg-beige">
+      <div class="container">
+        <section class="sec01 under-sec" aria-labelledby="sec01-ttl">
+          <hgroup class="ttl-sec left">
+            <p class="ttl-sec-en" lang="en">MESSAGE</p>
+            <h2 class="ttl-sec-ja" id="sec01-ttl">代表あいさつ</h2>
+          </hgroup>
+          <div class="message-inner">
+            <div class="message-txt">
+              <p>私たちは、大きな会社ではありません。その分、一軒一軒のご相談に時間をかけ、施工後も顔の見える関係を続けることを大切にしてきました。</p>
+              <p>リフォームは、工事が終わってからが本当のお付き合いです。住まいのことで困ったときに、最初に思い出してもらえる会社であり続けます。</p>
+              <p class="message-name">代表取締役 青空 太郎<small>※架空の人物です</small></p>
+            </div>
+            <figure class="message-img">
+              <img src="{{root}}images/company-office.jpg" alt="あおぞらリフォームの事務所のイメージ" width="1020" height="600">
+            </figure>
+          </div>
+        </section>
+
+        <section class="sec02 under-sec" aria-labelledby="sec02-ttl">
+          <hgroup class="ttl-sec left">
+            <p class="ttl-sec-en" lang="en">PROFILE</p>
+            <h2 class="ttl-sec-ja" id="sec02-ttl">会社情報</h2>
+          </hgroup>
+          <table class="table-info">
+            <tbody>
+              {{#each site.profile}}
+              <tr>
+                <th scope="row">{{th}}</th>
+                <td>{{td}}</td>
+              </tr>
+              {{/each}}
+            </tbody>
+          </table>
+        </section>
+
+        <section class="sec03 under-sec" aria-labelledby="sec03-ttl">
+          <hgroup class="ttl-sec left">
+            <p class="ttl-sec-en" lang="en">HISTORY</p>
+            <h2 class="ttl-sec-ja" id="sec03-ttl">沿革</h2>
+          </hgroup>
+          <dl class="history-list">
+            {{#each site.history}}
+            <div>
+              <dt>{{year}}</dt>
+              <dd>{{text}}</dd>
+            </div>
+            {{/each}}
+          </dl>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  {{>footer}}
+</body>
+</html>

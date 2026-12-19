@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  {{>head}}
+</head>
+<body>
+  {{>header}}
+
+  <main aria-labelledby="page-ttl">
+    {{>page-hero}}
+    <div class="under bg-beige">
+      <div class="container">
+        <p class="under-lead">ご相談の多い6つのリフォームをご紹介します。表示価格はすべて税込の目安です。現地調査のうえ、正式なお見積もりを無料でご提示します。</p>
+        <div class="service-list">
+          {{#each site.services}}
+          <section class="service-item" id="{{id}}" aria-labelledby="{{id}}-ttl">
+            <div class="service-img">
+              <img src="{{@root.root}}images/{{img}}" alt="" width="760" height="500" loading="lazy">
+            </div>
+            <div class="service-body">
+              <h2 class="service-ttl" id="{{id}}-ttl">{{name}}</h2>
+              <p class="service-txt">{{text}}</p>
+              <dl class="service-spec">
+                <div>
+                  <dt>料金目安</dt>
+                  <dd><strong class="price">{{price}}</strong><small>（税込）</small></dd>
+                </div>
+                <div>
+                  <dt>工期の目安</dt>
+                  <dd><strong>{{term}}</strong></dd>
+                </div>
+              </dl>
+              <p class="service-target"><strong>こんな方に：</strong>{{target}}</p>
+            </div>
+          </section>
+          {{/each}}
+        </div>
+        <p class="service-note">表示価格は目安です。現地調査のうえ、正式なお見積もりを無料でご提示します。お見積もり後の追加費用が発生する場合は、必ず事前にご説明し、ご了承いただいてから施工します。</p>
+      </div>
+    </div>
+  </main>
+
+  {{>footer}}
+</body>
+</html>

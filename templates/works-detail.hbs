@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  {{>head}}
+</head>
+<body>
+  {{>header}}
+
+  <main aria-labelledby="page-ttl">
+    {{>page-hero}}
+    <div class="under bg-beige">
+      <div class="container">
+        <article aria-labelledby="works-ttl">
+          <a href="{{root}}works/category/{{item.cat}}/" class="tag">{{item.catName}}</a>
+          <h2 class="works-ttl" id="works-ttl">{{item.title}}</h2>
+          <div class="works-ba">
+            <figure class="before">
+              <img src="{{root}}images/works-{{item.no}}-before.jpg" alt="{{item.title}}の施工前" width="1024" height="640">
+              <figcaption>Before（施工前）</figcaption>
+            </figure>
+            <figure class="after">
+              <img src="{{root}}images/works-{{item.no}}-after.jpg" alt="{{item.title}}の施工後" width="1024" height="640">
+              <figcaption>After（施工後）</figcaption>
+            </figure>
+          </div>
+          <table class="table-info works-table">
+            <tbody>
+              <tr>
+                <th scope="row">施工場所</th>
+                <td>{{item.place}}</td>
+              </tr>
+              <tr>
+                <th scope="row">費用（税込）</th>
+                <td><span class="price">{{item.price}}</span></td>
+              </tr>
+              <tr>
+                <th scope="row">工期</th>
+                <td>{{item.period}}</td>
+              </tr>
+              <tr>
+                <th scope="row">建物・築年数</th>
+                <td>{{item.building}}</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="works-boxes">
+            <section class="works-box" aria-labelledby="works-request">
+              <h3 id="works-request">お客様のご要望</h3>
+              <p>{{item.request}}</p>
+            </section>
+            <section class="works-box" aria-labelledby="works-point">
+              <h3 id="works-point">施工のポイント</h3>
+              <p>{{item.point}}</p>
+            </section>
+          </div>
+        </article>
+        <div class="btn-wrap center post-back">
+          <a href="{{root}}works/" class="btn navy">施工事例一覧へ戻る</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  {{>footer}}
+</body>
+</html>

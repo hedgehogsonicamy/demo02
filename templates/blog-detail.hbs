@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  {{>head}}
+</head>
+<body>
+  {{>header}}
+
+  <main aria-labelledby="page-ttl">
+    {{>page-hero}}
+    <div class="under bg-beige">
+      <div class="container">
+        <article class="post-box" aria-labelledby="post-ttl">
+          <div class="post-meta">
+            <time datetime="{{item.date}}">{{item.dateDot}}</time>
+            <span class="tag">{{item.cat}}</span>
+          </div>
+          <h2 class="post-ttl" id="post-ttl">{{item.title}}</h2>
+          <div class="post-content">
+            <figure class="post-thumb">
+              <img src="{{root}}images/{{item.img}}" alt="" width="1868" height="600">
+            </figure>
+            {{#each item.body}}
+            {{#if h3}}
+            <h3>{{h3}}</h3>
+            {{else}}
+            <p>{{p}}</p>
+            {{/if}}
+            {{/each}}
+          </div>
+        </article>
+        <div class="btn-wrap center post-back">
+          <a href="{{root}}blog/" class="btn navy">ブログ一覧へ戻る</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  {{>footer}}
+</body>
+</html>

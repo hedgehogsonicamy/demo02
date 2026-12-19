@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  {{>head}}
+</head>
+<body>
+  {{>header}}
+
+  <main aria-labelledby="page-ttl">
+    {{>page-hero}}
+    <div class="under bg-beige">
+      <div class="container">
+        <nav aria-label="施工事例のカテゴリ">
+          <ul class="filter-list">
+            <li><a href="{{root}}works/"{{#unless currentCat}} class="is-current" aria-current="page"{{/unless}}>すべて</a></li>
+            {{#each categories}}
+            <li><a href="{{@root.root}}works/category/{{slug}}/"{{#if (eq slug @root.currentCat)}} class="is-current" aria-current="page"{{/if}}>{{name}}</a></li>
+            {{/each}}
+          </ul>
+        </nav>
+        {{#if currentCatName}}
+        <h2 class="sr-only">{{currentCatName}}の施工事例</h2>
+        {{else}}
+        <h2 class="sr-only">施工事例一覧</h2>
+        {{/if}}
+        <div class="card-grid">
+          {{#each items}}
+          {{>card-works}}
+          {{/each}}
+        </div>
+        {{>pagination}}
+      </div>
+    </div>
+  </main>
+
+  {{>footer}}
+</body>
+</html>

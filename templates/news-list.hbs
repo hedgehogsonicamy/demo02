@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  {{>head}}
+</head>
+<body>
+  {{>header}}
+
+  <main aria-labelledby="page-ttl">
+    {{>page-hero}}
+    <div class="under bg-beige">
+      <div class="container">
+        <h2 class="sr-only">お知らせ一覧</h2>
+        {{>news-list}}
+        {{>pagination}}
+      </div>
+    </div>
+  </main>
+
+  {{>footer}}
+</body>
+</html>

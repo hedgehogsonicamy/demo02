@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  {{>head}}
+</head>
+<body>
+  {{>header}}
+
+  <main aria-labelledby="page-ttl">
+    {{>page-hero}}
+    <div class="under bg-beige">
+      <div class="container">
+        <section class="contact-box thanks-box" aria-labelledby="thanks-ttl">
+          <h2 id="thanks-ttl">お問い合わせありがとうございました</h2>
+          <p>内容を確認のうえ、2営業日以内に担当者よりご連絡いたします。<br>※このサイトは自主制作デモのため、実際の送信やご連絡は行われません。</p>
+          <div class="btn-wrap center">
+            <a href="{{root}}" class="btn navy">トップへ戻る</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  {{>footer}}
+</body>
+</html>

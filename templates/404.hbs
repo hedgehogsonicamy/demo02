@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  {{>head}}
+</head>
+<body>
+  {{>header}}
+
+  <main class="error" aria-labelledby="error-ttl">
+    <div class="container">
+      <p class="error-num" lang="en">404</p>
+      <h1 class="error-ttl" id="error-ttl">ページが見つかりませんでした</h1>
+      <p class="error-txt">お探しのページは、移動または削除された可能性があります。</p>
+      <div class="btn-wrap center">
+        <a href="{{root}}" class="btn navy">トップへ戻る</a>
+        <a href="{{root}}works/" class="btn orange">施工事例一覧を見る</a>
+      </div>
+    </div>
+  </main>
+
+  {{>footer}}
+</body>
+</html>

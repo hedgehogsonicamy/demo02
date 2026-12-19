@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  {{>head}}
+</head>
+<body>
+  {{>header}}
+
+  <main aria-labelledby="page-ttl">
+    {{>page-hero}}
+    <div class="under bg-beige">
+      <div class="container">
+        <p class="under-lead">入力内容をご確認のうえ、「送信する」ボタンを押してください。</p>
+        <div class="contact-box">
+          <h2 class="sr-only">入力内容の確認</h2>
+          <table class="table-info confirm-table" id="confirm-table">
+            <tbody>
+              <tr>
+                <th scope="row">お名前</th>
+                <td data-field="name"></td>
+              </tr>
+              <tr>
+                <th scope="row">電話番号</th>
+                <td data-field="tel"></td>
+              </tr>
+              <tr>
+                <th scope="row">メールアドレス</th>
+                <td data-field="email"></td>
+              </tr>
+              <tr>
+                <th scope="row">ご相談内容の種別</th>
+                <td data-field="category"></td>
+              </tr>
+              <tr>
+                <th scope="row">ご相談内容</th>
+                <td data-field="message"></td>
+              </tr>
+              <tr>
+                <th scope="row">ご希望の連絡方法</th>
+                <td data-field="method"></td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="form-note">このフォームは自主制作デモです。送信しても実際の相談は行われません。</p>
+          <div class="btn-wrap center confirm-btns">
+            <a href="{{root}}contact/" class="btn white large">入力内容を修正する</a>
+            <a href="{{root}}contact/thanks/" class="btn orange large" id="confirm-send">送信する</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  {{>footer}}
+</body>
+</html>

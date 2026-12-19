@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  {{>head}}
+</head>
+<body>
+  {{>header}}
+
+  <main>
+    <div class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="hero-en" lang="en">AOZORA REFORM</p>
+          <h1 class="hero-ttl">住み慣れた家を、<br>今の暮らしに合う形へ。</h1>
+          <p class="hero-txt">キッチンや浴室の水回りから外壁塗装まで。地域密着の自社施工で、現地調査とお見積もりは無料です。</p>
+          <div class="btn-wrap hero-btns">
+            <a href="{{root}}works/" class="btn white">施工事例を見る</a>
+            <a href="{{root}}contact/" class="btn orange">無料で相談する</a>
+          </div>
+        </div>
+        <div class="hero-img">
+          <img src="{{root}}images/hero-main.jpg" alt="リフォームを終えた住まいのイメージ" width="942" height="760">
+        </div>
+      </div>
+    </div>
+
+    <div class="contents">
+      <section class="sec01 top-sec" aria-labelledby="sec01-ttl">
+        <div class="container">
+          <hgroup class="ttl-sec">
+            <p class="ttl-sec-en" lang="en">PROMISE</p>
+            <h2 class="ttl-sec-ja" id="sec01-ttl">あおぞらリフォームの3つの約束</h2>
+          </hgroup>
+          <ol class="sec01-list">
+            {{#each site.promises}}
+            <li class="sec01-item">
+              <span class="sec01-num" lang="en">{{num}}</span>
+              <h3 class="sec01-ttl">{{title}}</h3>
+              <p class="sec01-txt">{{text}}</p>
+            </li>
+            {{/each}}
+          </ol>
+        </div>
+      </section>
+
+      <section class="sec02 top-sec bg-beige" aria-labelledby="sec02-ttl">
+        <div class="container">
+          <hgroup class="ttl-sec">
+            <p class="ttl-sec-en" lang="en">SERVICE</p>
+            <h2 class="ttl-sec-ja" id="sec02-ttl">サービス</h2>
+          </hgroup>
+          <div class="card-grid">
+            {{#each site.services}}
+            <article class="card">
+              <a href="{{@root.root}}service/#{{id}}" class="card-link">
+                <div class="card-img">
+                  <img src="{{@root.root}}images/{{img}}" alt="" width="760" height="500" loading="lazy">
+                </div>
+                <div class="card-body">
+                  <h3 class="card-ttl">{{name}}</h3>
+                  <p class="card-txt">{{text}}</p>
+                  <p class="card-price"><strong>{{price}}</strong>（税込・目安）／工期 {{term}}</p>
+                </div>
+              </a>
+            </article>
+            {{/each}}
+          </div>
+        </div>
+      </section>
+
+      <section class="sec03 top-sec" aria-labelledby="sec03-ttl">
+        <div class="container">
+          <hgroup class="ttl-sec">
+            <p class="ttl-sec-en" lang="en">WORKS</p>
+            <h2 class="ttl-sec-ja" id="sec03-ttl">施工事例</h2>
+          </hgroup>
+          <div class="sec03-list">
+            {{#each works}}
+            {{#if @first}}
+            <article class="sec03-main">
+              <a href="{{@root.root}}works/{{slug}}/" class="sec03-main-link">
+                <div class="sec03-ba">
+                  <figure class="sec03-ba-item">
+                    <img src="{{@root.root}}images/works-{{no}}-before.jpg" alt="{{title}}の施工前" width="1024" height="640" loading="lazy">
+                    <figcaption lang="en">BEFORE</figcaption>
+                  </figure>
+                  <figure class="sec03-ba-item after">
+                    <img src="{{@root.root}}images/works-{{no}}-after.jpg" alt="{{title}}の施工後" width="1024" height="640" loading="lazy">
+                    <figcaption lang="en">AFTER</figcaption>
+                  </figure>
+                </div>
+                <div class="sec03-main-body">
+                  <span class="tag">{{catName}}</span>
+                  <h3 class="sec03-main-ttl">{{title}}</h3>
+                  <p class="sec03-main-txt">{{request}}</p>
+                  <dl class="sec03-spec">
+                    <div>
+                      <dt>工期</dt>
+                      <dd>{{period}}</dd>
+                    </div>
+                    <div>
+                      <dt>費用</dt>
+                      <dd><strong>{{price}}</strong>（税込）</dd>
+                    </div>
+                    <div>
+                      <dt>建物</dt>
+                      <dd>{{building}}</dd>
+                    </div>
+                  </dl>
+                </div>
+              </a>
+            </article>
+            {{else}}
+            <article class="sec03-item">
+              <a href="{{@root.root}}works/{{slug}}/" class="sec03-item-link">
+                <div class="sec03-item-img">
+                  <img src="{{@root.root}}images/works-{{no}}-after.jpg" alt="{{title}}の施工後" width="1024" height="640" loading="lazy">
+                </div>
+                <div class="sec03-item-body">
+                  <span class="tag">{{catName}}</span>
+                  <h3 class="sec03-item-ttl">{{title}}</h3>
+                  <p class="sec03-item-meta">工期 {{period}} ／ <strong>{{price}}</strong>（税込）</p>
+                </div>
+              </a>
+            </article>
+            {{/if}}
+            {{/each}}
+          </div>
+          <div class="btn-wrap center sec03-btn">
+            <a href="{{root}}works/" class="btn navy">施工事例一覧へ</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec04 top-sec bg-beige" aria-labelledby="sec04-ttl">
+        <div class="container">
+          <hgroup class="ttl-sec">
+            <p class="ttl-sec-en" lang="en">NEWS</p>
+            <h2 class="ttl-sec-ja" id="sec04-ttl">お知らせ</h2>
+          </hgroup>
+          {{>news-list items=news}}
+        </div>
+      </section>
+    </div>
+  </main>
+
+  {{>footer}}
+</body>
+</html>

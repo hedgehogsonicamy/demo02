@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  {{>head}}
+</head>
+<body>
+  {{>header}}
+
+  <main aria-labelledby="page-ttl">
+    {{>page-hero}}
+    <div class="under bg-beige">
+      <div class="container">
+        <form class="search-form" action="{{root}}search/" method="get" role="search">
+          <label for="search-input" class="sr-only">サイト内検索</label>
+          <input type="search" class="form-input" id="search-input" name="s" placeholder="キーワードを入力">
+          <button type="submit" class="btn navy">検索</button>
+        </form>
+        <div class="search-result" id="search-result" aria-live="polite">
+          <section class="search-empty" id="search-empty" aria-labelledby="search-empty-ttl">
+            <h2 id="search-empty-ttl">該当するページが見つかりませんでした。</h2>
+            <p>キーワードを変えてお試しください。</p>
+            <div class="btn-wrap center">
+              <a href="{{root}}" class="btn navy">トップへ戻る</a>
+            </div>
+          </section>
+          <div id="search-hit" hidden>
+            <h2 class="sr-only">検索結果一覧</h2>
+            <p class="search-count" id="search-count"></p>
+            <ul class="search-list" id="search-list"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  {{>footer}}
+  <script type="application/json" id="search-index">{{{searchIndex}}}</script>
+</body>
+</html>
